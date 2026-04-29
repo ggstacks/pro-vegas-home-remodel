@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Pro Vegas Home Remodel - Construction Company News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest construction company news and tips from Pro Vegas Home Remodel in Las Vegas, NV.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 29 Apr 2026 08:30:20 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>info@vegashomeremodel.com (Pro Vegas Home Remodel)</managingEditor>
+    <webMaster>info@vegashomeremodel.com (Pro Vegas Home Remodel)</webMaster>
+    
+  </channel>
+</rss>
